@@ -1,0 +1,22 @@
+:root {
+  --bg: #fff7fa;
+  --card: #ffffff;
+  --ink: #3b2a3f;
+  --muted: #8a7790;
+  --pink: #f4a6c0;
+  --pink-d: #e0709a;
+  --purple: #9b7bd6;
+  --line: #f1e1ea;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.5;
+}

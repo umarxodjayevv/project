@@ -1,0 +1,11 @@
+.auth { background: var(--card); border-radius: 18px; padding: 14px 18px; margin-bottom: 16px; box-shadow: 0 4px 16px rgba(224, 112, 154, 0.1); }
+.auth-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.auth-hint { color: var(--muted); font-size: 0.85rem; margin: 0; flex: 1; min-width: 200px; }
+.auth-btn { border: 1px solid var(--line); background: #fff; color: var(--ink); padding: 8px 14px; border-radius: 10px; cursor: pointer; font-weight: 600; }
+.auth-btn.primary { background: var(--pink-d); color: #fff; border-color: var(--pink-d); }
+.auth-btn.danger { color: #c0392b; }
+.auth-btn:disabled { opacity: 0.6; cursor: default; }
+.auth form { margin-top: 12px; display: grid; gap: 10px; }
+.auth-err { background: #fff3d6; border-radius: 10px; padding: 8px 10px; font-size: 0.9rem; }
+.auth-switch { background: none; border: 0; color: var(--muted); text-decoration: underline; cursor: pointer; font-size: 0.85rem; }
+.auth-ok { color: #2e9d6f; font-weight: 600; font-size: 0.9rem; }
